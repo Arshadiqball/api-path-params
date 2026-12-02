@@ -1,0 +1,9 @@
+{
+  "schema": [
+    "invoice_id",
+    "line_id"
+  ],
+  "used": [
+    "invoice_id"
+  ]
+}
